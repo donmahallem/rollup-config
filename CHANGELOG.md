@@ -1,3 +1,10 @@
+## [4.2.83](https://github.com/donmahallem/rollup-config/compare/v4.2.82...v4.2.83) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @rollup/plugin-commonjs to ~29.1.2 ([#1401](https://github.com/donmahallem/rollup-config/issues/1401)) ([c937cfc](https://github.com/donmahallem/rollup-config/commit/c937cfc31239ec3da25d134c4bf7bf33a5f52fe0))
+
 ## [4.2.82](https://github.com/donmahallem/rollup-config/compare/v4.2.81...v4.2.82) (2026-12-01)
 
 
