@@ -1,3 +1,10 @@
+## [4.2.86](https://github.com/donmahallem/rollup-config/compare/v4.2.85...v4.2.86) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @rollup/plugin-replace to ~6.1.0 ([#1404](https://github.com/donmahallem/rollup-config/issues/1404)) ([7bb3d3b](https://github.com/donmahallem/rollup-config/commit/7bb3d3bb8570d6a1db1f1525a81fc18d8e3d57b6))
+
 ## [4.2.85](https://github.com/donmahallem/rollup-config/compare/v4.2.84...v4.2.85) (2026-12-29)
 
 
