@@ -1,3 +1,10 @@
+## [4.2.85](https://github.com/donmahallem/rollup-config/compare/v4.2.84...v4.2.85) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @rollup/plugin-node-resolve to ~16.1.0 ([#1403](https://github.com/donmahallem/rollup-config/issues/1403)) ([47f4c8c](https://github.com/donmahallem/rollup-config/commit/47f4c8c394b90ca60f8a31f079a9457a609148d5))
+
 ## [4.2.84](https://github.com/donmahallem/rollup-config/compare/v4.2.83...v4.2.84) (2026-12-29)
 
 
