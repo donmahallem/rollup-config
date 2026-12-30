@@ -1,3 +1,10 @@
+## [4.2.88](https://github.com/donmahallem/rollup-config/compare/v4.2.87...v4.2.88) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency rollup to ~4.71.1 ([#1406](https://github.com/donmahallem/rollup-config/issues/1406)) ([6c8f9c5](https://github.com/donmahallem/rollup-config/commit/6c8f9c5de637ae2b61323a8334e0ff7be983eaa7))
+
 ## [4.2.87](https://github.com/donmahallem/rollup-config/compare/v4.2.86...v4.2.87) (2026-12-30)
 
 
