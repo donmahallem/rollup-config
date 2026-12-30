@@ -1,3 +1,10 @@
+## [4.2.87](https://github.com/donmahallem/rollup-config/compare/v4.2.86...v4.2.87) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @rollup/plugin-typescript to ~12.4.0 ([#1405](https://github.com/donmahallem/rollup-config/issues/1405)) ([245a817](https://github.com/donmahallem/rollup-config/commit/245a817e18123e5340e0c342e0f569d2508678e5))
+
 ## [4.2.86](https://github.com/donmahallem/rollup-config/compare/v4.2.85...v4.2.86) (2026-12-29)
 
 
